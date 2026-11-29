@@ -34,6 +34,8 @@ day 11 -Task 3                                                     Yes
    day 27
    day 28
    day 29 info that vtu intership registrations last date is 30 NOV
+   day 30 heard that its a fake news 
+   
    
            
   
