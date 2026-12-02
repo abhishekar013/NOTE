@@ -37,6 +37,7 @@ day 11 -Task 3                                                     Yes
    day 30 heard that its a fake news 
    day 31 time table arrived 21 start
    day 32 papper publication has been planned and it may cost 4k per head
+   day 33  papper publication acceptance received total amount is 10k
    
    
    
