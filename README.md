@@ -39,6 +39,7 @@ day 11 -Task 3                                                     Yes
    day 32 papper publication has been planned and it may cost 4k per head
    day 33  papper publication acceptance received total amount is 10k
    day 34 pressure for publication of papper
+   day 35 papper publication amount paid 10k 
    
    
    
