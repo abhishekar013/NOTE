@@ -40,6 +40,7 @@ day 11 -Task 3                                                     Yes
    day 33  papper publication acceptance received total amount is 10k
    day 34 pressure for publication of papper
    day 35 papper publication amount paid 10k 
+   day 36 got scammed for publication of Q4 instead of Q3 
    
    
    
