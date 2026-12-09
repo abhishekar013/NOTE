@@ -45,7 +45,7 @@ day 11 -Task 3                                                     Yes
    day 38 Qspiders Enquire rajajinagar and basavangudi
    day 39 back to klb 
    day 40 thinking to do internship in hyd 
-          koampally branch 10km away from vinayaka home
+          koampally branch 10km away from vinayaka home 
           
     
     
